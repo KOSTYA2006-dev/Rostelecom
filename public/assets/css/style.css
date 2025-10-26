@@ -1,0 +1,239 @@
+
+.auth-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.auth-link {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s ease;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.auth-link:hover {
+    color: #0039a6;
+    background-color: #f1f5f9;
+}
+
+.auth-link.active {
+    color: #0039a6;
+    font-weight: 600;
+    background-color: #eff6ff;
+}
+
+.separator {
+    color: #cbd5e1;
+    font-weight: 300;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.registration-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    border: 1px solid #f1f5f9;
+}
+
+.registration-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 12px;
+    color: #0039a6;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.3;
+}
+
+.description {
+    color: #64748b;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+}
+
+label span {
+    color: #e30613;
+    margin-left: 2px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s ease;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    background-color: transparent;
+}
+
+input[type="text"]:focus,
+input[type="password"],
+input[type="email"]:focus {
+    border-bottom-color: #0039a6;
+}
+
+input[type="text"]::placeholder,
+input[type="password"],
+input[type="email"]::placeholder {
+    color: #000000;
+    font-weight: 400;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 28px;
+    padding: 12px 0;
+}
+
+input[type="checkbox"] {
+    margin-right: 12px;
+    margin-top: 2px;
+    transform: scale(1.2);
+    accent-color: #0039a6;
+}
+
+.checkbox-label {
+    font-weight: 400;
+    color: #374151;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.btn-register {
+    background-color: #0039a6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.2s ease;
+    margin-top: 8px;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+.btn-register:hover {
+    background-color: #002a7c;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 57, 166, 0.2);
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 24px;
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.login-link a {
+    color: #0039a6;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.login-link a:hover {
+    color: #002a7c;
+    text-decoration: underline;
+}
+
+
+
+.thank-you-container {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    width: 100%;
+    max-width: 600px;
+    padding: 60px 40px;
+    border: 1px solid #f1f5f9;
+    text-align: center;
+}
+
+.thank-you-icon {
+    font-size: 64px;
+    color: #10b981;
+    margin-bottom: 24px;
+}
+
+
+.thank-you-message {
+    color: #64748b;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .thank-you-container {
+        padding: 40px 24px;
+        margin: 0 16px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    body {
+        font-size: 15px;
+    }
+
+    .thank-you-message {
+        font-size: 16px;
+    }
+}
